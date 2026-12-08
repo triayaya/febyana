@@ -1,0 +1,184 @@
+/* 1. PENGATURAN DASAR WEBSITE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef5fb; /* Biru sangat muda untuk latar */
+    color: #1e293b;
+    line-height: 1.7;
+}
+
+/* 2. HEADER WEBSITE */
+header {
+    background-color: #1d4ed8; /* Biru utama */
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* 3. MENU NAVIGASI */
+nav {
+    background-color: #0f172a; /* Biru gelap hampir hitam */
+    text-align: center;
+    padding: 14px;
+}
+
+nav a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+/* 4. HALAMAN BERANDA (HERO) */
+.hero {
+    background-color: #dbeafe; /* Biru pastel */
+    text-align: center;
+    padding: 55px 20px;
+    border-bottom: 3px solid #93c5fd;
+}
+
+.hero h2 {
+    color: #1e3a8a;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+/* 5. TOMBOL (MODIFIKASI BENTUK PILL) */
+.tombol {
+    display: inline-block;
+    background-color: #2563eb;
+    color: #ffffff;
+    padding: 12px 26px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 25px; /* Sudut melengkung penuh */
+    font-weight: bold;
+}
+
+.tombol:hover {
+    background-color: #1e40af;
+}
+
+/* 6. BAGIAN MATERI */
+main {
+    max-width: 960px;
+    margin: 0 auto; /* Supaya konten berada di tengah layar */
+}
+
+.materi {
+    background-color: #ffffff;
+    margin: 25px 20px;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #3b82f6;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.06);
+}
+
+.materi h2 {
+    color: #1d4ed8;
+    margin-bottom: 15px;
+}
+
+.materi h3 {
+    color: #1e3a8a;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.materi p {
+    margin-bottom: 12px;
+}
+
+.materi ul {
+    padding-left: 25px;
+    margin-bottom: 12px;
+}
+
+/* 7. GAMBAR ILUSTRASI & KOTAK PUISI */
+.gambar-ilustrasi {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    border: 2px solid #bfdbfe;
+}
+
+.kotak-puisi {
+    background-color: #f8fafc;
+    border-left: 5px solid #2563eb;
+    padding: 18px 22px;
+    margin: 15px 0;
+    font-style: italic;
+    border-radius: 0 8px 8px 0;
+}
+
+.tipografi-unik {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #eff6ff;
+    padding: 20px;
+    border-radius: 8px;
+    line-height: 1.5;
+    font-weight: bold;
+    color: #1e3a8a;
+}
+
+/* 8. KARTU PROFIL */
+.kartu-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.kartu {
+    background-color: #eff6ff;
+    border-left: 5px solid #1d4ed8;
+    padding: 20px;
+    flex: 1 1 250px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.kartu img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%; /* Foto profil bulat */
+    border: 3px solid #2563eb;
+}
+
+.kartu h3 {
+    color: #1d4ed8;
+    margin-top: 12px;
+}
+
+/* 9. FOOTER */
+footer {
+    background-color: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+    font-size: 14px;
+}
